@@ -1,0 +1,470 @@
+Primeira tópico INTEIROS:
+
+Prompt usado:
+"crie uma questão contextualizada envolvendo números inteiros negativos e positivos (como variação de temperatura ou saldo bancário) para alunos do ensino fundamental, apresentando o gabarito comentado."
+
+**Questão Contextualizada:**
+
+Na temperatura do ar, registrou-se um decrecimento constante de 2°C por hora, passando de -10°C.
+Durante quantas horas o ar manteria uma temperatura negativa?
+
+**Gabarito:**
+
+-10°C + 2°C × 5 = -10°C + 10°C = 0°C
+
+**Explicação:**
+
+A temperatura passaria por: -10°C, -8°C, -6°C, -4°C, -2°C, 0°C. Portanto, o ar manteria uma
+temperatura negativa por 5 horas.
+
+Prompt usado:
+"Um aluno tentou resolver -8+(5) e respondeu +13, dizendo que "menos com menos dá mais". Corrija o raciocínio dele, explique a diferença entre soma de números negativos e regra de sinais da multiplicação, e mostre o resultado correto."
+
+O aluno correu um equívoco na interpretação do sinal do resultado. A diferença entre a operação
+de adição e a multiplicação de números negativos é fundamental para entender o correto
+resultado.
+
+Vamos corrigir o raciocínio do aluno:
+
+**Solução correta:**
+
+-8 + 5 = -3
+
+Explicação:
+
+1. **Sinal da soma de números:** Quando somamos um número negativo com um número positivo, o
+sinal do resultado é negativo, não positivo. O sinal é mantido independente do sinal das outras
+duas casas, não é modificado pela adição de um sinal ao outro.
+
+2. **Sinal da multiplicação de números:** Quando multiplicamos um número negativo por um número
+positivo, o resultado é um número negativo. No entanto, para resolver o problema da adição de
+números, estamos focando na adição de números negativos.
+
+3. **Correção do aluno:** O erro do aluno está em misturar a adição de números negativos com a
+multiplicação de sinais. A multiplicação de números negativos com números positivos resulta em
+números negativos, e não nas operações que o aluno fez.
+
+**Resultado correto:**
+
+-8 + 5 = -3
+
+Em resumo, a correção está na interpretação do sinal do resultado da adição e na compreensão da
+multiplicação de números negativos, que gera um resultado negativo, não uma soma positiva.
+
+Segundo tópico EXPRESSÕES NUMÉRICAS:
+
+Prompt usado:
+"Elabore uma expressão numérica de nível básico contendo parênteses, adição, subtração e multiplicação, e resolva passo a passo indicando a ordem de prioridade das operações."
+
+**Expressão Numérica:**
+
+5 + (3 × 2) - 4 ÷ 2
+
+**Passo a Passo:**
+
+1. Primeiro, resolvemos a operação dentro dos parênteses (3 × 2):
+   3 × 2 = 6
+
+2. Agora, substituímos o valor de 3 × 2 na expressão original:
+   5 + 6 - 4 ÷ 2
+
+3. Agora, realizamos a operação do sinal de divisão (4 ÷ 2):
+   4 ÷ 2 = 2
+
+4. Agora, substituímos o valor de 4 ÷ 2 na expressão original:
+   5 + 6 - 2
+
+5. Agora, realizamos a operação do sinal de subtração (5 + 6 - 2):
+   5 + 6 = 11
+   11 - 2 = 9
+
+6. Agora, substituímos o valor de 5 + 6 - 2 na expressão original:
+   9 - 4
+
+7. Agora, realizamos a operação do sinal de subtração (9 - 4):
+   9 - 4 = 5
+
+**Resultado:**
+
+5 + (3 × 2) - 4 ÷ 2 = 5 + 6 - 2 = 11 - 2 = 9 - 4 = 5
+
+**Explicação:**
+
+- Segundo o critério de precedência das operações, as operações dentro dos parênteses são
+realizadas primeiro (3 × 2 = 6).
+- Em seguida, as operações dentro das chaves são realizadas, que neste caso não há.
+- Em seguida, as operações dentro das chaves são realizadas (4 ÷ 2 = 2).
+- Em seguida, as operações fora das chaves são realizadas (5 + 6 - 2 = 9 - 2 = 7).
+- Finalmente, a operação fora das chaves é realizada (9 - 4 = 5).
+
+Portanto, o resultado da expressão é 5.
+
+Prompt usado:
+"Na expressão $10 + 4 \times 2$, um aluno respondeu $28$ porque somou $10 + 4$ antes de multiplicar por $2$. Explique de forma didática qual regra de precedência ele ignorou e refaça a conta corretamente."
+
+O erro do aluno se deve a um confundimento com a precedência das operações matemáticas. Aqui
+está a explicação e a recriação da conta corretamente:
+
+**Expressão Original:**
+10 + 4 × 2
+
+**Compreensão da Precedência:**
+1. **O primeiro critério de precedência é a operação dentro dos parênteses.**
+   - Nenhuma operação está dentro dos parênteses neste caso, então vamos passar direto à próxima
+regra.
+2. **A segunda regra é a divisão ou multiplicação, que tem a mesma precedência.**
+   - Multiplicação tem mais alta precedência que adição, então multiplicaremos antes de somar.
+3. **A terceira regra é a adição ou subtração, que tem a mesma precedência.**
+   - Adição tem mais alta precedência que subtração, então somaremos depois de multiplicar.
+
+**Recriação da conta corretamente:**
+
+1. Primeiro, realizamos a multiplicação (4 × 2):
+   4 × 2 = 8
+   Agora a expressão é 10 + 8
+
+2. Agora, somamos 10 + 8:
+   10 + 8 = 18
+
+**Resultado correto:**
+10 + 4 × 2 = 18
+
+O erro do aluno foi ignorar a operação de multiplicação, que tem mais alta precedência que a
+adição. Lembre-se, o sinal de "m" para multiplicação se refere à operação de multiplicação, não
+à quantidade de "m".
+
+Terceiro tópico FRAÇÕES:
+
+Prompt usado:
+"Crie um problema prático do dia a dia que exija a soma de duas frações com denominadores diferentes (por exemplo, dividir uma pizza ou medir ingredientes de uma receita) e mostre a resolução completa."
+
+**Situação:**
+
+João tem duas pizzas iguais e quer dividir cada uma em partes iguais para distribuir para seus
+amigos. A pizza A é de 1/2 e a pizza B é de 1/3. João quer dividir cada pizza em partes iguais
+de 1/6 cada.
+
+**Problema:**
+Quantas partes de 1/6 cada de cada pizza João pode tirar?
+
+**Resolução:**
+
+1. Primeiro, vamos dividir a pizza A em partes iguais de 1/6. Vamos fazer: 1/2 ÷ 1/6
+
+2. O sinal "÷" neste caso se refere a divisão, não à quantidade de "÷". Para resolver a divisão
+de frações, podemos usar o método de "múltiplos de". Nesse caso, multiplicamos o denominador da
+primeira fração (2) pelo denominador da fração que queremos obter (6) e o numerador da primeira
+fração pelo numerador da fração que queremos obter (6). Assim, ficamos com 1/2 × 6/6 = 6/12
+
+3. Agora, precisamos simplificar 6/12. 6/12 pode ser reduzido para 1/2 porque 6 divide em 2,
+então 6/12 = 1/2
+
+4. Agora, vamos dividir 1/2 por 1/6. Vamos fazer: 1/2 ÷ 1/6
+
+5. Agora, precisamos reduzir 1/2 em um número que possa multiplicar 1/6. Como 2 é o dobro de 1,
+podemos multiplicar 1/2 por 2/2 que é igual a 1. Assim, ficamos com: 1/2 × 2/2 = 2/4
+
+6. Agora, precisamos simplificar 2/4. 2/4 pode ser reduzido para 1/2 porque 2 divide em 2, então
+2/4 = 1/2
+
+**Resultado:**
+João pode tirar 1/2 partes de 1/6 de cada pizza.
+
+Prompt usado:
+"Ao somar $\frac{1}{3} + \frac{1}{4}$, um aluno escreveu $\frac{2}{7}$, somando numerador com numerador e denominador com denominador. Aponte o erro conceitual e demonstre como encontrar o denominador comum para resolver a soma."
+
+O aluno fez um erro conceitual ao esquecer o cálculo necessário para encontrar o denominador
+comum e somar os numeradores e denominadores diretamente. Vamos demonstrar como encontrar o
+denominador comum e resolver a soma corretamente.
+
+### Passo 1: Identificar o erro conceitual
+
+O aluno fez:
+
+- Numerador + Numerador = 1 + 1 = 2
+- Denominador + Denominador = 3 + 4 = 7
+
+Portanto, ele encontrou 2/7 como o resultado da soma, ignorando o cálculo necessário.
+
+### Passo 2: Encontrar o denominador comum
+
+Vamos encontrar o denominador comum do denominador 3 e do denominador 4.
+
+1. Encontramos os divisores comuns de 3 e 4. Ambos são 1, 2, 3, 4.
+2. O maior divisor comum é 12, porque 3 * 4 = 12 e 4 * 3 = 12.
+3. O denominador comum é 12.
+
+### Passo 3: Reduzir as frações
+
+Vamos reduzir as frações 1/3 e 1/4 para um denominador de 12:
+
+1. 1/3 = 4/12 (porque 1 * 4 = 4)
+2. 1/4 = 3/12 (porque 1 * 3 = 3)
+
+### Passo 4: Somar as frações
+
+Agora, somamos as frações reduzidas:
+
+4/12 + 3/12 = 7/12
+
+Portanto, o aluno correu o erro conceitual ao somar diretamente os numeradores e denominadores e
+não ao encontrar o denominador comum primeiro. O resultado correto é 7/12.
+
+Quarto tópico PORCENTAGEM:
+
+Prompt usado:
+"Crie uma questão de matemática sobre porcentagem, de dificuldade básica, envolvendo um desconto ou acréscimo em uma compra, e apresente a resolução passo a passo."
+
+**Questão:**
+
+Um produto custava R$ 150,00 e foi vendido com um desconto de 20%. Qual era o preço final do
+produto?
+
+**Passo a Passo:**
+
+1. Primeiro, vamos encontrar o valor do desconto. Para isso, multiplicamos o preço original pelo
+desconto em porcentagem. Neste caso, o desconto é de 20% (ou seja, 0,20 em decimal).
+
+   Desconto = Preço Original x (Desconto em Porcentagem ÷ 100)
+   Desconto = R$ 150,00 x (0,20 ÷ 100)
+            = R$ 150,00 x 0,02
+            = R$ 3,00
+
+   Então, o preço do produto com desconto é R$ 150,00 - R$ 3,00 = R$ 147,00.
+
+2. Agora, para encontrar o preço final, precisamos acrescentar o desconto ao preço original.
+Isso é feito multiplicando o preço original pelo desconto em porcentagem, e depois subtraindo o
+resultado dessa multiplicação do preço original.
+
+   Preço Final = Preço Original x (1 - Desconto em Porcentagem ÷ 100)
+                = R$ 150,00 x (1 - 0,20 ÷ 100)
+                = R$ 150,00 x (1 - 0,02)
+                = R$ 150,00 x 0,98
+                = R$ 147,00
+
+Portanto, o preço final do produto era R$ 147,00.
+
+**Explicação:**
+
+- O desconto de 20% significa que o preço do produto diminuiu em 20%.
+- Para encontrar o valor do desconto, multiplicamos o preço original pelo desconto em
+porcentagem (0,20 em decimal).
+- O preço do produto com desconto é o preço original menos o valor do desconto.
+- Para encontrar o preço final, somamos o valor do desconto ao preço original.
+- O desconto é multiplicado pelo preço original, e depois subtraído do preço original para obter
+o valor do desconto, que é acrescentado ao preço original para obter o preço final.
+
+Resposta final: O preço final do produto era R$ 147,00.
+
+Prompt usado:
+"Um aluno precisava calcular $20\%$ de desconto em uma camisa que custava $\text{R\$ } 80,00$ e respondeu que o valor final é $\text{R\$ } 60,00$ porque apenas subtraiu $20$ direto de $80$. Explique que, embora o valor numérico tenha coincidido por acaso nesse exemplo, o método está errado, e mostre como calcular $20\%$ de qualquer valor."
+
+O aluno fez um erro na interpretação do problema e na maneira como ele calculou o desconto. A
+correta maneira de calcular 20% de qualquer valor é multiplicando o valor original pelo
+percentual em decimal.
+
+Agora, vamos corrigir o erro do aluno e explicar como calcular 20% de qualquer valor.
+
+**Correção do método:**
+
+1. **Identificamos o percentual:** O percentual em questão é 20%, que pode ser representado como
+0,20 em decimal.
+
+2. **Calculamos o desconto:** Para encontrar 20% de qualquer valor, multiplicamos o valor
+original pelo percentual em decimal (0,20 em este caso).
+
+3. **Resolvendo o problema:**
+
+   - Valor original da camisa: R$ 80,00
+   - Percentual de desconto: 20% = 0,20
+
+   Calculando o desconto:
+   \[
+   \text{Desconto} = \text{Valor original} \times \text{Percentual em decimal}
+   \]
+   \[
+   \text{Desconto} = 80,00 \times 0,20 = 16,00
+   \]
+
+4. **Calcular o valor final:**
+   \[
+   \text{Valor final} = \text{Valor original} - \text{Desconto}
+   \]
+   \[
+   \text{Valor final} = 80,00 - 16,00 = 64,00
+   \]
+
+**Explicação:**
+
+O erro do aluno estava em não entender que a multiplicação deve ser aplicada à quantidade (R$
+80,00) e não diretamente ao percentual (20%). Ele subtraiu 20% do valor, mas não aplicou o
+percentual à quantidade, o que resultou em um erro numérico.
+
+A correta maneira de calcular 20% de qualquer valor é multiplicando o valor original pelo
+percentual em decimal. No exemplo dado, 20% de R$ 80,00 é R$ 16,00, o que resulta em um valor
+final de R$ 64,00 após o desconto.
+
+Quinto tópico REGRA DE TRÊS:
+
+Prompt usado:
+"Formule um problema simples de regra de três simples diretamente proporcional (como consumo de combustível por quilômetro rodado ou tempo de produção de peças) com a resolução estruturada."
+
+**Problema:**
+
+Se uma motocicleta pode percorrer 100 km em 2 horas, quanto tempo levaria para ela percorrer 300
+km?
+
+**Passo a Passo:**
+
+1. **Identificamos a proporção:** A motocicleta percorre 100 km em 2 horas. Portanto, a
+proporção é 100 km : 2 horas.
+
+2. **Identificamos a variável:** A variável que queremos encontrar é o tempo (em horas) para
+percorrer 300 km.
+
+3. **Formulamos a proporção:** Para encontrar o tempo necessário para percorrer 300 km, vamos
+usar a proporcionalidade: Tempo : Distância = Constante
+
+4. **Identificamos as variáveis:** Tempo = T, Distância = 300 km
+
+5. **Construímos a proporção:**
+   \[
+   \frac{T}{300 \text{ km}} = \frac{2 \text{ horas}}{100 \text{ km}}
+   \]
+
+6. **Resolvemos a proporção:** Vamos multiplicar a parte do lado direito pela inversa da parte
+do lado esquerdo para resolver a proporção:
+   \[
+   T = \frac{2 \text{ horas} \times 300 \text{ km}}{100 \text{ km}} = \frac{600}{100} = 6 \text{
+horas}
+   \]
+
+7. **Concluímos:** A resposta é que a motocicleta levaria 6 horas para percorrer 300 km.
+
+**Explicação:**
+
+- Primeiro, identificamos que a variável que queremos encontrar é o tempo, que é o resultado de
+multiplicar o tempo por 300 km e dividir por 100 km.
+- Usamos a proporcionalidade para formular a proporção, que é a relação entre o tempo (em horas)
+e a distância percorrida (em km).
+- Solucionamos a proporção para encontrar o tempo necessário, que é 6 horas.
+
+Prompt usado:
+"Um aluno montou uma regra de três para saber quanto tempo $4$ pedreiros levam para erguer um muro que $2$ pedreiros fazem em $6$ dias, e respondeu $12$ dias. Corrija a resposta explicando o conceito de grandezas inversamente proporcionais."
+
+O aluno fez um erro conceitual ao não entender que a questão está envolvendo uma regra de três
+inversamente proporcional. Vamos resolver a questão corretamente:
+
+**Regra de três inversamente proporcional:**
+- Se $2$ pedreiros podem fazer $1$ muro em $6$ dias, então os $4$ pedreiros precisam fazer $1$
+muro em $3$ dias para compensar.
+
+**Explicação:**
+
+1. **Identificamos a questão:** A questão diz que $2$ pedreiros podem fazer $1$ muro em $6$
+dias, então precisamos encontrar quanto tempo levará para $4$ pedreiros fazer $1$ muro.
+
+2. **Formulamos a relação:** A relação é inversamente proporcional porque os $2$ pedreiros fazem
+$1$ muro em $6$ dias. Então, os $4$ pedreiros precisam fazer $1$ muro em $\frac{6}{2} = 3$ dias.
+
+3. **Calculamos a resposta:**
+   \[
+   \text{Tempo necessário para $4$ pedreiros = } \frac{6 \text{ dias}}{2} = 3 \text{ dias}
+   \]
+
+4. **Concluímos:** A resposta correta é $3$ dias, não $12$ dias, porque estamos lidando com a
+inversão de proporção. Os $4$ pedreiros precisam fazer $1$ muro em $\frac{6}{2} = 3$ dias, o que
+é $3$ vezes mais rápido do que os $2$ pedreiros.
+
+**Explicação do erro do aluno:**
+O aluno fez um erro ao interpretar a questão como um problema de regra de três simples. A regra
+de três simples é quando temos duas variáveis que são diretamente proporcionais, como o tempo e
+a distância em um problema de viajem.
+
+No entanto, a questão está envolvendo uma relação inversamente proporcional, onde a quantidade
+de pedreiros diminui ao mesmo tempo que o tempo aumenta para compensar. Portanto, o erro do
+aluno foi na interpretação da questão e na aplicação da regra de três simples, que é aplicada
+quando temos duas variáveis diretamente proporcionais.
+
+Sexto tópico EQUAÇÃO DE 1º GRAU:
+
+Prompt usado:
+"Crie uma equação do 1º grau com uma incógnita em ambos os lados da igualdade (no formato $ax + b = cx + d$) e demonstre o passo a passo para isolar o $x$."
+
+Um exemplo de uma equação do 1º grau é a seguinte:
+
+\[ 3x + 5 = 7x - 2 \]
+
+**Passo a Passo para isolar o x:**
+
+1. **Identificar os termos do lado esquerdo (x e os constantes):**
+   - A primeira parte do lado esquerdo é $3x$.
+   - A segunda parte do lado esquerdo é $5$.
+   - A primeira parte do lado direito é $7x$.
+   - A segunda parte do lado direito é $-2$.
+
+2. **Isolar $x$ no lado esquerdo:**
+   - Primeiro, vamos somar $-7x$ à ambos os lados da equação para remover a $7x$ do lado
+direito. Isso resultará em:
+     \[ 3x + 5 + (-7x) = 7x - 2 + (-7x) \]
+     Simplificando, obtemos:
+     \[ -4x + 5 = -2 \]
+
+3. **Isolar $x$ no lado direito:**
+   - Agora, vamos adicionar $2$ a ambos os lados da equação para remover o $-2$ do lado direito.
+Isso resultará em:
+     \[ -4x + 5 + 2 = -2 + 2 \]
+     Simplificando, obtemos:
+     \[ -4x + 7 = 0 \]
+
+4. **Isolar $x$ finalmente:**
+   - Agora, vamos subtrair $7$ da ambos os lados da equação para remover $7$ do lado esquerdo.
+Isso resultará em:
+     \[ -4x + 7 - 7 = 0 - 7 \]
+     Simplificando, obtemos:
+     \[ -4x = -7 \]
+
+5. **Resolver $x$:**
+   - Finalmente, vamos dividir ambos os lados da equação por $-4$ para obter $x$:
+     \[ \frac{-4x}{-4} = \frac{-7}{-4} \]
+     Simplificando, obtemos:
+     \[ x = \frac{7}{4} \]
+
+Portanto, a solução da equação $3x + 5 = 7x - 2$ é $x = \frac{7}{4}$.
+
+Prompt usado:
+"$3x - 5 = 10$, um aluno fez $3x = 10 - 5$ e encontrou $x = \frac{5}{3}$. Identifique o erro na troca de lado do número $-5$ e explique o princípio da igualdade para chegar à resposta certa."
+
+O aluno transformou isso em:
+$$3x = 10 - 5$$
+Então ele encontrou $x = \frac{5}{3}$.
+
+No entanto, a maneira correta de resolver este tipo de equação é mantê-la como está: $3x - 5 =
+10$. Vamos explicar o motivo do erro e como chegar à resposta correta:
+
+1. **Mantém o lado do número $-5$ no lado esquerdo da equação:**
+
+Para resolver essa equação corretamente, você deve manter o termo $-5$ no lado esquerdo da
+equação e mover o $10$ para o lado direito da equação.
+
+2. **Mova o $10$ para o lado direito:**
+   - Para isso, você precisa deslocar $10$ para o lado direito da equação, então você deve
+subtrair $10$ do lado direito da equação:
+     \[ 3x - 5 = 10 \]
+     \[ 3x - 5 - 10 = 10 - 10 \]
+     \[ 3x - 15 = 0 \]
+
+3. **Isolar $x$:**
+
+   Agora você precisa mover o $3x$ para o lado direito da equação. Para isso, você precisa somar
+$15$ ao lado direito da equação:
+     \[ 3x - 15 + 15 = 0 + 15 \]
+     \[ 3x = 15 \]
+
+4. **Divida ambos os lados pela $3$ para resolver $x$:**
+   \[ \frac{3x}{3} = \frac{15}{3} \]
+   \[ x = 5 \]
+
+Portanto, o erro do aluno foi na troca do lado do número $-5$, que deveria permanecer no lado
+esquerdo, resultando em $3x = 10 - 5$ (que seria $x = \frac{5}{3}$). O erro correto é manter o
+$-5$ no lado esquerdo e mover $10$ para o lado direito, resultando em $3x = 15$, então $x = 5$.

@@ -1,0 +1,273 @@
+Primeiro tópico INTEIROS:
+
+Prompt usado:
+"crie uma questão contextualizada envolvendo números inteiros negativos e positivos (como variação de temperatura ou saldo bancário) para alunos do ensino fundamental, apresentando o gabarito comentado."
+
+**Questão:**
+A temperatura em um dia foi -3°C na cama e +10°C na escada. Qual era a diferença entre elas?
+
+**Gabarito:** 13°C
+
+**Resolução:**
+Diferença = Temperatura escada – Temperatura cama
+= +10°C – (-3°C)
+= +10°C + 3°C (subtrair um número negativo é como somar o seu oposto)
+= +13°C
+
+**Comentário:** A temperatura de -3°C é menor que a temperatura de +10°C, mas o valor positivo
+indica que ela está mais próxima do zero. Quando somamos números negativos e positivos, somamos
+os valores absolutos e colocamos o sinal da direita para esquerda: 3 + 10 = 13. Portanto, a
+temperatura é de +13°C.
+
+**Dica:** O resultado é sempre positivo quando somamos temperaturas diferentes.
+
+Prompt usado:
+"Um aluno tentou resolver -8+(5) e respondeu +13, dizendo que "menos com menos dá mais". Corrija o raciocínio dele, explique a diferença entre soma de números negativos e regra de sinais da multiplicação, e mostre o resultado correto."
+
+**Resposta do aluno:** -8+(5) = +13
+
+**Razão do aluno:** "Menos com menos dá mais" (subtração é a mesma coisa que somar oposto).
+
+**Dica:** O resultado de uma subtração é sempre negativo, independente da ordem dos números.
+
+**Explicação:**
+- Quando somamos um número positivo e um número negativo, o sinal do maior módulo (valor
+absoluto) indica a direção do resultado.
+- Multiplicar por -1 é como "inverter" os sinais. Portanto, multiplicar 5 vezes -1 dá +5.
+
+**Resolução correta:**
+- Subtração de números negativos é a mesma coisa que somar o oposto (multiplicado por -1).
+- Resolvemos como soma:
+  - Somamos 8 e 5 = 13
+  - Multiplicamos 5 vezes -1 para obter o sinal: +5
+
+**Resultado correto:** -3
+
+**Dica:** A diferença entre números negativos é sempre positiva.
+
+Segundo tópico EXPRESSÕES NUMÉRICAS:
+
+Prompt usado:
+"Elabore uma expressão numérica de nível básico contendo parênteses, adição, subtração e multiplicação, e resolva passo a passo indicando a ordem de prioridade das operações."
+
+**Expressão:** 4 + 3 × (2 – 1)²
+
+**Resolução:**
+1. Primeiro, resolve as expressões dentro dos parênteses:
+   - Operação dentro do parêntese: 2 – 1 = 1
+   - Resposta: 4 + 3 × 1²
+
+2. Agora temos 4 + 3 × 1²
+   - Primeiro multiplicamos: 3 × 1² = 3 × 1 = 3
+   - Resposta: 4 + 3
+
+3. Agora somamos: 4 + 3 = 7
+   - Resposta final: 7
+
+**Resposta:** 7
+
+Prompt usado:
+"Na expressão $10 + 4 \times 2$, um aluno respondeu $28$ porque somou $10 + 4$ antes de multiplicar por $2$. Explique de forma didática qual regra de precedência ele ignorou e refaça a conta corretamente."
+
+**Resposta do aluno:** $10 + 4 \times 2 = 10 + 8 = 18$
+
+**Razão do aluno:** "Somamos primeiro porque somos mais próximos."
+
+**Dica:** O sinal de multiplicação é mais próximo que o sinal de adição. Portanto, ele respondeu
+como se tivesse feito $4 \times 2$ antes.
+
+**Resolução correta:**
+1. Resolvemos a operação dentro dos parênteses:
+   - Operação dentro do parêntese: $2 – 1 = 1$
+   - Resposta: $10 + 3$
+
+2. Agora somamos: $10 + 3 = 13$
+
+**Resposta correta:** $13$
+
+Terceiro tópico FRAÇÕES:
+
+Prompt usado:
+"Crie um problema prático do dia a dia que exija a soma de duas frações com denominadores diferentes (por exemplo, dividir uma pizza ou medir ingredientes de uma receita) e mostre a resolução completa."
+
+**Problema:**
+- Você está fazendo uma refeição e precisa colocar 2/3 de pão em cada prato e 1/4 de salada em
+cada prato.
+- Quantos pratos você pode fazer com 600 gramas de pão e 800 gramas de salada?
+
+**Resolução:**
+1. Resolvemos a fração da pizza:
+   - 2/3 × 600 = 400 g (pode colocar 400g em cada prato)
+
+2. Resolvemos a fração do salgado:
+   - 1/4 × 800 = 200 g
+
+3. Agora somamos: 400 + 200 = 600 gramas.
+
+**Resposta:** Você pode fazer 5 pratos com o que tem na casa.
+
+**Dica:** O resultado é sempre positivo porque você está usando todas as quantidades
+disponíveis, mesmo se houver sobras.
+
+Prompt usado:
+"Ao somar $\frac{1}{3} + \frac{1}{4}$, um aluno escreveu $\frac{2}{7}$, somando numerador com numerador e denominador com denominador. Aponte o erro conceitual e demonstre como encontrar o denominador comum para resolver a soma."
+
+**Resposta do aluno:** $\frac{1}{3} + \frac{1}{4} = \frac{2}{7}$
+
+**Dica:** Somar frações é somar os numeradores e colocar em comum o denominador.
+
+**Explicação:**
+- Soma dos numeradores: $1 + 1 = 2$
+- Denominadores diferentes, precisamos encontrar um número que seja múltiplo de ambos.
+- Primeiro, multiplicamos os denominadores: $3 \times 4 = 12$
+
+**Resolução correta:**
+1. Encontramos o denominador comum:
+   - Multiplicamos 3 e 4: $3 \times 4 = 12$
+   - Resposta: $\frac{1}{3} + \frac{1}{4}$
+
+2. Agora somamos os numeradores: $1 + 1 = 2$
+
+**Resposta correta:** $\frac{2}{12}$, simplificado: $\frac{1}{6}$
+
+**Dica:** O denominador comum é o menor múltiplo dos denominadores, que é o menor número
+múltiplo de ambos.
+
+Quarto tópico PORCENTAGEM:
+
+Prompt usado:
+"Crie uma questão de matemática sobre porcentagem, de dificuldade básica, envolvendo um desconto ou acréscimo em uma compra, e apresente a resolução passo a passo."
+
+**Questão:** Você comprou 2 lanches no preço de R$ 18,00 cada e recebeu 5% de desconto. Qual é o
+valor total da compra?
+
+**Resolução:**
+1. Primeiro, resolvemos o acréscimo do imposto:
+   - Imposto = 5/100 × R$ 36
+   - Resposta: R$ 1.80
+
+2. Agora somamos os valores: R$ 18 + R$ 1.80 = R$ 19,80
+
+**Resposta:** O valor total da compra foi de R$ 19,80.
+
+**Dica:** É importante lembrar que o preço final é sempre maior do que a soma dos valores pagos
+e imposto.
+
+Prompt usado:
+"Um aluno precisava calcular $20\%$ de desconto em uma camisa que custava $\text{R\$ } 80,00$ e respondeu que o valor final é $\text{R\$ } 60,00$ porque apenas subtraiu $20$ direto de $80$. Explique que, embora o valor numérico tenha coincidido por acaso nesse exemplo, o método está errado, e mostre como calcular $20\%$ de qualquer valor."
+
+**Resposta do aluno:** 80 - 20 = 60
+
+**Dica:** Somar 10% (ou subtrair 90%) dá o mesmo resultado.
+
+**Resolução correta:**
+1. Encontramos $10\%$ do valor original:
+   - Multiplicamos: $80 \times 10\% = 80 \times 0,1 = R\$ 8$
+
+2. Agora subtrainos esse resultado do preço original: $80 - 8 = 72$
+
+**Resposta correta:** O valor final é de R$ 72.
+
+**Dica:** Calculamos $20\%$ da compra multiplicando pelo percentual em decimal, que é $100/20 =
+5$, ou por $1 + 10\%$. Portanto, $20\% \times x = 1,2x$, onde $1,2x$ é o valor original com
+$20\%$ de desconto.
+
+Quinto tópico REGRA DE TRÊS:
+
+Prompt usado:
+"Formule um problema simples de regra de três simples diretamente proporcional (como consumo de combustível por quilômetro rodado ou tempo de produção de peças) com a resolução estruturada."
+
+**Problema:** Você resolveu 100 peças em 5 minutos. Quantas você fará no final do dia se
+trabalhar 4 horas?
+
+**Resolução:**
+1. Primeiro, encontramos o tempo médio de produção:
+   - 1 minuto = 60 segundos
+   - Tempo total: $5 + 4 \times 60 = 275$ minutos
+
+2. Agora resolvemos a relação direta proporcional:
+   - Produzimos 100 peças em 275 minutos, então 1 peça em 275/100 minutos
+   - Quantidade de peças em $x$ minutos: $\frac{1}{275} \times x$
+
+3. Agora substituímos o tempo:
+   - $x = 4 \times 60 = 240$ minutos
+
+4. Resolvemos a multiplicação:
+   - Produzimos 100 peças em 275/100 minutos, então 1 peça em 240/100 minutos
+   - $x = 240 \times \frac{1}{10} = 24$ minutos
+
+**Resposta:** Você fará 24 peças no final do dia.
+
+**Dica:** O valor de tempo é a mesma, então só multiplicamos o número de peças por esse valor.
+
+Prompt usado:
+"Um aluno montou uma regra de três para saber quanto tempo $4$ pedreiros levam para erguer um muro que $2$ pedreiros fazem em $6$ dias, e respondeu $12$ dias. Corrija a resposta explicando o conceito de grandezas inversamente proporcionais."
+
+**Resposta do aluno:** $4 \times 6 = 24$, então dividimos $24$ por $2$, resulta em $12$.
+
+**Dica:** Quando multiplicamos duas medidas, elas estão sendo multiplicadas. Quando dividimos,
+as unidades são invertidas e o resultado é a soma dos dois valores multiplicados.
+
+**Resolução correta:**
+1. Encontramos o tempo médio de trabalho:
+   - $4 + 2 = 6$ pedreiros fazem em $6$ dias
+   - Resposta: $x = \frac{6}{6} = 1$ dia
+
+2. Agora resolvemos a relação inversamente proporcional:
+   - Tempo médio de trabalho é o mesmo, então multiplicamos os valores de cada lado por um
+número que seja igual em ambos: $4 \times 1 = x \times 6$
+
+3. Resolvemos a equação: $x = \frac{4}{6} \times 1 = \frac{2}{3}$ dia
+
+**Resposta correta:** $4$ pedreiros levam $\frac{2}{3}$ dias para erguer o muro.
+
+**Dica:** A relação entre as grandezas é inversamente proporcional. Portanto, a resposta do
+aluno está errada porque misturou conceitos de multiplicação e divisão: multiplicar por $1$ não
+faz diferença em uma divisão.
+
+Sexto tópico EQUAÇÃO DE 1º GRAU:
+
+Prompt usado:
+"Crie uma equação do 1º grau com uma incógnita em ambos os lados da igualdade (no formato $ax + b = cx + d$) e demonstre o passo a passo para isolar o $x$."
+
+**Equação:** $2x - 3 = 4x + 5$
+
+**Resolução:**
+1. Primeiro, somamos os termos sem variáveis do lado esquerdo:
+   - Resposta: $-3 = 2x + 4x + 5$
+
+2. Agora somamos os termos sem variáveis no lado direito:
+   - Resposta: $-3 = 6x + 5$
+
+3. Isolamos o $x$ do lado esquerdo:
+   - Resposta: $-8 = 6x$
+   - Dividimos ambos os lados por $6$: $-\frac{8}{6} = x$
+   - Simplificamos: $-\frac{4}{3} = x$
+
+**Resposta:** $x = -\frac{4}{3}$
+
+**Dica:** A chave para resolver a equação é entender que o sinal do lado esquerdo deve ser igual
+ao sinal do lado direito.
+
+Prompt usado:
+"$3x - 5 = 10$, um aluno fez $3x = 10 - 5$ e encontrou $x = \frac{5}{3}$. Identifique o erro na troca de lado do número $-5$ e explique o princípio da igualdade para chegar à resposta certa."
+
+**Resposta do aluno:** Resolvemos como se fosse a equação $10 - 5 = 3x$, ou seja, tiramos $-5$
+de $10$. Resposta: $3x = 10 - 5 = 5$
+
+**Dica:** O sinal no lado esquerdo do igualdade é o mesmo que nos termos sem variáveis.
+Portanto, não pode trocar.
+
+**Resolução correta:**
+1. Primeiro, somamos os termos sem variáveis do lado direito:
+   - Resposta: $3x = 10 + 5$
+
+2. Agora resolvemos a relação inversamente proporcional:
+   - Multiplicamos ambos os lados por $\frac{1}{3}$ para isolar o $x$:
+     - Resposta: $x = \frac{10 + 5}{3}$
+     - Simplificamos: $x = \frac{15}{3} = 5$
+
+**Resposta correta:** $x = 5$
+
+**Dica:** O sinal do lado direito deve ser o mesmo que nos termos sem variáveis. Portanto, a
+troca de lados é errada porque estamos invertendo os sinais: $-5$ torna-se $+5$.

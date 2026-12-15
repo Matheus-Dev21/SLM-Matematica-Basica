@@ -1,0 +1,11 @@
+# Modelos quantizados grandes (não subir no Git padrão)
+*.gguf
+*.bin
+*.safetensors
+
+# Pastas e arquivos temporários / locais
+outputs/
+modelo_matematica_gguf/
+__pycache__/
+*.pyc
+.env
